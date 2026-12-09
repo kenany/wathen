@@ -4,8 +4,8 @@
 
 ## Example
 
-``` javascript
-var wathen = require('wathen');
+```javascript
+import { wathen } from 'wathen';
 
 wathen(100, 10);
 // => 134.74669948168537
@@ -13,20 +13,19 @@ wathen(100, 10);
 
 ## Installation
 
-``` bash
+```bash
 $ npm install wathen
 ```
 
 ## API
 
-``` javascript
-var wathen = require('wathen');
+```javascript
+import { wathen } from 'wathen';
 ```
 
-### `wathen(weight, reps)`
+### `wathen(weight: number, reps: number)`
 
 Given _Number_ `weight` and _Number_ `reps`, returns Wathen's one-repetition
 maximum as a _Number_.
-
 
    [1]: https://en.wikipedia.org/wiki/One-repetition_maximum#Wathen
